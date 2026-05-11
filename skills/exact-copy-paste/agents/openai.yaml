@@ -1,0 +1,4 @@
+interface:
+  display_name: "Exact Copy Paste"
+  short_description: "Copy exact tokens and IDs only"
+  default_prompt: "Use $exact-copy-paste only to move this exact token."

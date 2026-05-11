@@ -1,0 +1,39 @@
+{
+  "name": "exact-copy-paste",
+  "version": "0.1.0",
+  "description": "Teach Codex to preserve exact opaque/plain values by extracting, transferring, pasting, and verifying them instead of retyping.",
+  "author": {
+    "name": "Werz"
+  },
+  "homepage": "https://openai.com/",
+  "repository": "https://openai.com/",
+  "license": "MIT",
+  "keywords": [
+    "copy",
+    "paste",
+    "exact-text",
+    "clipboard",
+    "workflow"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Exact Copy Paste",
+    "shortDescription": "Copy exact tokens and IDs only",
+    "longDescription": "Exact Copy Paste adds a narrow Codex skill for moving opaque/plain values such as tokens, hashes, IDs, paths, URLs, config literals, and UI form values exactly as-is. It is not for normal code writing, refactoring, prose editing, or text that should be modified while being copied.",
+    "developerName": "Werz",
+    "category": "Productivity",
+    "capabilities": [
+      "Read",
+      "Write",
+      "Interactive"
+    ],
+    "websiteURL": "https://openai.com/",
+    "privacyPolicyURL": "https://openai.com/policies/row-privacy-policy/",
+    "termsOfServiceURL": "https://openai.com/policies/row-terms-of-use/",
+    "defaultPrompt": [
+      "Move this exact token only, without retyping it"
+    ],
+    "brandColor": "#0F766E",
+    "screenshots": []
+  }
+}
